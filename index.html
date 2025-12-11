@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>God of War – Fan Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1a1a1a;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fbeebom.com%2Fgod-of-war-20th-anniversary-brings-fresh-ragnarok-content-art-exhibition-and-more%2F&psig=AOvVaw1eTdW18ZLH8zo88XZEp430&ust=1764126367351000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCOCWroSpjJEDFQAAAAAdAAAAABAE') no-repeat center center / cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    nav {
+      background: #111;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: #f0f0f0;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff4500;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    .section img {
+      max-width: 100%;
+      border: 3px solid #333;
+      border-radius: 8px;
+      display: block;
+      margin: 1rem auto;
+    }
+
+    .footer {
+      background: #111;
+      color: #888;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    button {
+      display: block;
+      margin: 1rem auto;
+      padding: 0.75rem 1.5rem;
+      background: #ff4500;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #e03e00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <img src="f.jpg" alt="" style="width: 100%; height: 99%;">
+</header>
+
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#personajes">Personajes</a>
+    <a href="#galeria">Galería</a>
+  </nav>
+
+  <div class="container">
+    <section id="historia" class="section">
+      <h2>Historia</h2>
+      <p>
+        “God of War” es una serie de videojuegos centrada en Kratos, un espartano atormentado por su pasado divino. En la nueva saga ambientada en la mitología nórdica, Kratos vive con su hijo Atreus y viajan juntos enfrentando dioses y monstruos antiguos.
+      </p>
+    </section>
+
+    <section id="personajes" class="section">
+      <h2>Personajes Principales</h2>
+      <ul>
+        <li><strong>Kratos:</strong> El protagonista, un guerrero espartano con una fuerza descomunal.</li>
+        <li><strong>Atreus:</strong> Hijo de Kratos, joven con curiosidad y habilidades emergentes.</li>
+        <li><strong>Freya:</strong> Diosa con conocimientos de magia y mitología nórdica.</li>
+      </ul>
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Galería</h2>
+      <img src="1.png" alt="Kratos">
+      <img src="2.jpg" alt="Guerrero mitológico">
+    </section>
+
+    <section class="section">
+      <h2>Interacción</h2>
+      <p>Haz clic en el botón para ver una frase épica de Kratos:</p>
+      <button id="quoteBtn">Mostrar frase</button>
+      <p id="quote"></p>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <p>God of war - Todos los derechos de autor reservados</p>
+  </footer>
+
+  <script>
+    const frases = [
+      "La sangre de los dioses corre por mis venas.",
+      "Nunca más seré esclavo.",
+      "El valor no reside en el poder, sino en el corazón.",
+      "No hay victoria sin sacrificio."
+    ];
+
+    document.getElementById('quoteBtn').addEventListener('click', () => {
+      const idx = Math.floor(Math.random() * frases.length);
+      document.getElementById('quote').textContent = frases[idx];
+    });
+  </script>
+</body>
+</html>
